@@ -20,3 +20,5 @@ How [fuzzydocs](https://github.com/CynicDog/fuzzydocs) works, with the numbers t
 10. [Keeping](Keeping): what the page keeps in the browser, and what it exports.
 11. [The repository (PostgreSQL)](Repository): the server's repository, a dictionary of any shape kept as
     typed tables (no jsonb), its views, revisions, and the API.
+12. [Deploying](Deploying): the levels it runs at, the file, a local process, a container, compose and
+    Kubernetes (kind, AKS), the repository in PostgreSQL.
