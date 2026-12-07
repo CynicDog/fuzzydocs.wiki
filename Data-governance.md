@@ -4,7 +4,7 @@ This document covers how the page ties the folder and the business dictionary to
 files (the database schema and the sensitive columns), the IT meta derived from them, the bridge that gives each
 standard column its business term, personal data and masking, the 스키마 pages (standard columns, catalog, personal
 data overview), and the semantic model written as Apache Ossie. The business dictionary itself is in [Business
-terms](05-business-terms.md); the meaning signal the bridge reads is in [The meaning space (LSA)](Meaning-space).
+terms](Business-terms); the meaning signal the bridge reads is in [The meaning space (LSA)](Meaning-space).
 
 Previous: [Term suggestions](Term-suggestions). Next: [Ask and AI](Ask-and-AI).
 
@@ -216,7 +216,7 @@ name.** The other signals add evidence or raise a question.
 Masking is off when the page opens: values are shown as they are until it is turned on in Settings › Personal data ›
 Mask, for the session (`app.privacy.on`). What is personal data, and how it would be masked, is shown either way.
 What is sent to an AI is masked as the page masks what it shows, so only while masking is on ([Ask and
-AI](09-ask-and-ai.md#network-off-unless-a-provider-is-turned-on)).
+AI](Ask-and-AI#network-off-unless-a-provider-is-turned-on)).
 
 **Personal data is the IT meta's to say.** The business dictionary does not mark it
 (`src/page/application/glossary/sensitive.js`). The sensitive columns come from four sources (`reindexSensitive`,

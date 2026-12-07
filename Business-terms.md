@@ -5,7 +5,7 @@ Enterprise Business Dictionary, how a term is found in the folder (columns, ment
 Terms view shows, formulas run on the folder's tables, and putting a term in. How the dictionary was organized, and
 why, is in [Dictionary principles](Dictionary-principles); how the suggestions while putting a term in were
 measured is in [Term suggestions](Term-suggestions); how terms meet the company's standard columns is in [Data
-governance](08-data-governance.md).
+governance](Data-governance).
 
 Previous: [The meaning space (LSA)](Meaning-space). Next: [Dictionary principles](Dictionary-principles).
 
@@ -76,7 +76,7 @@ term has 유사어 (synonyms), 계산식 (formula), 한글명 (Korean name), 데
 English keys are read too: `major`, `middle`, `minor`, `name`, `synonyms`, `formula`, `koreanName`, `dataType`,
 `description`. Synonyms may be a list or a string split by commas, semicolons or slashes. A `개인정보` (or `민감정보`,
 `sensitive`, `pii`) field is read and kept, but it masks nothing: personal data is the IT meta's to say ([Data
-governance](08-data-governance.md#personal-data-and-masking)).
+governance](Data-governance#personal-data-and-masking)).
 
 **Adding one.** **Terms › + 사전 추가** starts from the usual shape, an empty shape (drag in the fields, add the
 levels), a JSON file, or the built-in Enterprise Business Dictionary. A shape is changed in its **Shape** view; rows can
@@ -84,7 +84,7 @@ be pasted from a sheet whose first row names the columns.
 
 **One in use.** One dictionary is in use at a time: the one last picked (`use`, `src/page/interface/terms/terms.js`).
 Putting one in use folds its names into the space of meaning and makes the space again ([The meaning
-space](04-meaning-space.md#folding-the-dictionary-leads)), corrects images' OCR toward its words again, and works out
+space](Meaning-space#folding-the-dictionary-leads)), corrects images' OCR toward its words again, and works out
 the standard columns' terms and personal data again. It is done a step at a time, with the progress card up first.
 
 **Kept.** Dictionaries are kept in this browser, in IndexedDB (database `fuzzydocs`, store `dictionaries`), else in
@@ -296,7 +296,7 @@ abbreviations count only in capitals (AR, never "ar" or "are").
 A form's confidence is a logistic of its kind, whether it has two letters or fewer, its best place's signals and how
 many places it has (`INFERRED_WEIGHTS`, `src/page/domain/inferred/decide.js`); it is shown from `INFERRED_SHOW`, 0.35,
 the lowest confidence whose held-out shown precision was 0.9 or more. How it was measured is in [Term
-suggestions](07-term-suggestions.md#inferred-mentions).
+suggestions](Term-suggestions#inferred-mentions).
 
 **Performance.** The forms come from the index, never by reading every text for every name: its words are grouped once
 by first letter (and Hangul words by last syllable), and only the group of a name's first letter is looked through. A
@@ -393,7 +393,7 @@ In the semantic model, the terms' formulas are metrics ([Data governance](Data-g
   passages export.
 - Term usage shows each column's file with its date and author.
 - The standard columns a term is say which signals made each match ([Data
-  governance](08-data-governance.md#proposing-terms-the-bridge)).
+  governance](Data-governance#proposing-terms-the-bridge)).
 
 ## References
 

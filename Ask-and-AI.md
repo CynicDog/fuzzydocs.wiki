@@ -127,7 +127,7 @@ Then:
 - **Seen before sent.** The first request of a session, and every answer request, shows what will be sent: the
   question and the passages.
 - **Masked before sent.** Personal data, as the registry and the IT meta say ([Data
-  governance](08-data-governance.md#personal-data-and-masking)), is masked before it is sent, always: the question,
+  governance](Data-governance#personal-data-and-masking)), is masked before it is sent, always: the question,
   the passages and the texts embedded (`app.mask(s, true)`). The screen's masking (Settings › Personal data › Mask), off
   when the page opens, governs only what the page shows.
 - **Keys stay local.** An API key is kept in memory for the session, or in this browser if the person chooses. It is

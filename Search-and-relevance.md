@@ -4,7 +4,7 @@ This document covers how the page relates documents by the words they share and 
 into, keywords by TF-IDF, related documents by cosine similarity, search by fuzzy matching and BM25 with Korean read
 as it is typed, the passages search and Ask answer with, and the graph and reader that show it all. The space of
 meaning, which finds documents by the company their words keep, has a document of its own: [The meaning space
-(LSA)](04-meaning-space.md).
+(LSA)](Meaning-space).
 
 Previous: [Reading documents](Reading-documents). Next: [The meaning space (LSA)](Meaning-space).
 

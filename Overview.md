@@ -61,7 +61,7 @@ read again, and the reads are kept in the browser ([Keeping](Keeping)).
 
 Once every file is in, `Corpus.build` (`src/page/application/indexing/corpus.js`) makes the TF-IDF index, the
 documents' keywords, the edges between related documents, and the space of meaning ([Search and
-relevance](03-search-and-relevance.md), [The meaning space](Meaning-space)). Search, Ask, the graph and the
+relevance](Search-and-relevance), [The meaning space](Meaning-space)). Search, Ask, the graph and the
 reader work from these.
 
 ### 2. A dictionary is put in use
@@ -83,7 +83,7 @@ columns, with no file of its own. Then each business term is compared with each 
 spelling, the words the standards are made of, their meaning in the folder and the values of the folder's columns. A
 standard whose best term is sure takes it; one with candidates but none sure is marked to choose; a person's choice
 overrides both. A term then answers to its standards' names and takes their type and masking ([Data
-governance](08-data-governance.md)).
+governance](Data-governance)).
 
 The rule that does most of the work: **the DDL's description is the logical name, and the logical name is a term's
 name.** With the built-in dictionary and the built-in registry, 187 of its 275 standard columns get a sure term

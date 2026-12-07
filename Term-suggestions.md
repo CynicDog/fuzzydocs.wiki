@@ -3,7 +3,7 @@
 This document covers what the page suggests while a term is put in, and how each suggestion was measured: the group a
 term goes in, its synonyms, and the columns no term names; the numbers before and after; the thresholds chosen and
 why; and what is still wrong. The numbers are written by `node tools/eval/suggest.mjs` into the [evaluation
-report](07-term-suggestions-report.md); the ones quoted here are copied from it. Where the form and the panel sit in
+report](Term-suggestions-report); the ones quoted here are copied from it. Where the form and the panel sit in
 the page is in [Business terms](Business-terms#putting-a-term-in); the space of meaning the *meaning* signal
 reads is in [The meaning space (LSA)](Meaning-space). It also covers how a term's [inferred mentions](#inferred-mentions) were
 measured: forms the dictionary does not list, put forward on a term's page.

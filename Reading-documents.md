@@ -3,7 +3,7 @@
 This document covers how a folder becomes documents: listing it, the workers that read each file, and how each kind
 is read: Office files, the tables found in sheets, PDF, images by OCR and its corrections, text and CSV, AI chat
 transcripts, and SQL files. What the page then does with the text is in [Search and
-relevance](03-search-and-relevance.md); what it keeps of the reads is in [Keeping](Keeping).
+relevance](Search-and-relevance); what it keeps of the reads is in [Keeping](Keeping).
 
 Previous: [Overview](Overview). Next: [Search and relevance](Search-and-relevance).
 

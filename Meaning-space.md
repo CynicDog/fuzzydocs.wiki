@@ -109,7 +109,7 @@ column, `∷17` say. In each row their weights are added and the row is scaled t
   stay columns of their own. A word that is two terms' name folds into the first term that names it. The built-in
   dictionary admits no such word ([Business terms](Business-terms#one-concept-one-term-one-name)).
 - The standard columns a term is given later (the IT meta's names, [Data
-  governance](08-data-governance.md#what-the-term-then-takes)) are not folded: the space is the dictionary's own
+  governance](Data-governance#what-the-term-then-takes)) are not folded: the space is the dictionary's own
   names'.
 
 ## The factorisation
@@ -267,7 +267,7 @@ A unit test holds these to floors. With an embedding model, Ask's fusion of word
   *group* 0.92, *select* 0.91, *join* 0.90: the SQL files' keywords keep company, and some of the strongest directions
   are about queries and T-SQL literals (`n'isin`, `n'issuer_lei`) rather than the business.
 - **Korean.** A Korean word is its stem (particles and endings cut, [Search and
-  relevance](03-search-and-relevance.md#terms)). A compound written as one word (매출보고서) is one term of the space,
+  relevance](Search-and-relevance#terms)). A compound written as one word (매출보고서) is one term of the space,
   not its pieces.
 - **Small folders.** With few documents the directions are few and noisy; under three documents there is no space.
 - **A query's words must be in the space.** A word in one row only, or in more than half, or past the 20,000 kept, has
