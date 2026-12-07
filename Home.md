@@ -18,3 +18,5 @@ How [fuzzydocs](https://github.com/CynicDog/fuzzydocs) works, with the numbers t
    and masking, the catalog, the semantic model.
 9. [Ask and AI](Ask-and-AI): Ask, and the optional AI providers and embedding model.
 10. [Keeping](Keeping): what the page keeps in the browser, and what it exports.
+11. [The repository (PostgreSQL)](Repository): the server's repository, a dictionary of any shape kept as
+    typed tables (no jsonb), its views, revisions, and the API.

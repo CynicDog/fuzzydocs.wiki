@@ -88,7 +88,8 @@ space](Meaning-space#folding-the-dictionary-leads)), corrects images' OCR toward
 the standard columns' terms and personal data again. It is done a step at a time, with the progress card up first.
 
 **Kept.** Dictionaries are kept in this browser, in IndexedDB (database `fuzzydocs`, store `dictionaries`), else in
-local storage, and never sent anywhere ([Keeping](Keeping)). Each keeps a **README** in Markdown (`readme` in its
+local storage, and never sent anywhere ([Keeping](Keeping)); when fuzzydocs's server serves the page, they are
+kept in its PostgreSQL repository instead, as typed tables ([The repository](Repository)). Each keeps a **README** in Markdown (`readme` in its
 JSON), shown first among its views and edited in place (`src/page/interface/terms/markdown.js`). Its views are README,
 Overview (개요), Map of meaning (의미 지도), Add terms (용어 입력) and As JSON.
 

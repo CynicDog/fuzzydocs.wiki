@@ -2,17 +2,18 @@
 
 This document covers what the page keeps in this browser, and what it lets a person take out: the folder read, the
 dictionaries, the registry files, the settings and the embedding model's vectors; and the exports. Nothing is sent
-anywhere, unless an AI provider is turned on ([Ask and AI](Ask-and-AI)).
+anywhere, unless an AI provider is turned on ([Ask and AI](Ask-and-AI)), or the page is served by fuzzydocs's
+own server, which keeps the dictionaries and registry files in its repository ([The repository](Repository)).
 
-Previous: [Ask and AI](Ask-and-AI). Back to the [Overview](Overview).
+Previous: [Ask and AI](Ask-and-AI). Next: [The repository (PostgreSQL)](Repository).
 
 ## What is kept where
 
 | what | where | code |
 |---|---|---|
 | the folder read | IndexedDB `fuzzydocs-folder` | `src/page/infrastructure/store/folder.js` |
-| the dictionaries | IndexedDB `fuzzydocs`, store `dictionaries`; else local storage; else the session only | `src/page/infrastructure/store/dictionaries.js` |
-| the registry files (schema, sensitive) and the columns marked in the page | IndexedDB `fuzzydocs-registry`; else the session only | `src/page/infrastructure/store/registry.js` |
+| the dictionaries | IndexedDB `fuzzydocs`, store `dictionaries`; else local storage; else the session only; served by fuzzydocs's server, its PostgreSQL repository | `src/page/infrastructure/store/dictionaries.js`, `src/page/infrastructure/store/server.js` |
+| the registry files (schema, sensitive) and the columns marked in the page | IndexedDB `fuzzydocs-registry`; else the session only; served by fuzzydocs's server, its repository | `src/page/infrastructure/store/registry.js`, `src/page/infrastructure/store/server.js` |
 | the settings, the view, the graph's shape and grouping, panel widths | local storage | the page's `remember` |
 | the embedding model's vectors | IndexedDB, with the folder, by the model and the file's read key | [Ask and AI](Ask-and-AI#the-model-in-the-page) |
 | an AI API key | memory for the session, or this browser if chosen; never in an export | [Ask and AI](Ask-and-AI) |
